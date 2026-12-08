@@ -19,3 +19,8 @@ test_cases:
     inputs:
       nums: [0]
     output: 0
+
+  test_case_71:
+    inputs:
+      nums: [4, 2, 0]
+    output: 2
