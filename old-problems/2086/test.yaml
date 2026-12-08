@@ -24,3 +24,8 @@ test_cases:
     inputs:
       hamsters: .HHH.
     output: -1
+
+  test_case_179:
+    inputs:
+      hamsters: .HH.H.H.H..
+    output: 3
