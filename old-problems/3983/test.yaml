@@ -1,0 +1,24 @@
+name: 3983. Subsequence After One Replacement
+
+types:
+  inputs:
+    s: std::string
+    t: std::string
+  output: bool
+
+solutions:
+  cpp:
+    function: canMakeSubsequence
+
+test_cases:
+  example_1:
+    inputs:
+      s: cat
+      t: chat
+    output: true
+
+  example_2:
+    inputs:
+      s: plane
+      t: apple
+    output: false
