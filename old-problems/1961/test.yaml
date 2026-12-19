@@ -22,3 +22,9 @@ test_cases:
       s: "iloveleetcode"
       words: ["apples", "i", "love", "leetcode"]
     output: false
+
+  test_case_7:
+    inputs:
+      s: "a"
+      words: ["aa", "aaaa", "banana"]
+    output: false
