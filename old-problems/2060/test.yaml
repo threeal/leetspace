@@ -1,0 +1,30 @@
+name: 2060. Check if an Original String Exists Given Two Encoded Strings
+
+types:
+  inputs:
+    s1: std::string
+    s2: std::string
+  output: bool
+
+solutions:
+  cpp:
+    function: possiblyEquals
+
+test_cases:
+  example_1:
+    inputs:
+      s1: "internationalization"
+      s2: "i18n"
+    output: true
+
+  example_2:
+    inputs:
+      s1: "l123e"
+      s2: "44"
+    output: true
+
+  example_3:
+    inputs:
+      s1: "a5b"
+      s2: "c5b"
+    output: false
