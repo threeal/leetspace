@@ -1,0 +1,21 @@
+name: 3964. Minimum Lights to Illuminate a Road
+
+types:
+  inputs:
+    lights: std::vector<int>
+  output: int
+
+solutions:
+  cpp:
+    function: minLights
+
+test_cases:
+  example_1:
+    inputs:
+      lights: [0, 0, 0, 0]
+    output: 2
+
+  example_2:
+    inputs:
+      lights: [0, 0, 0, 2, 0]
+    output: 1
