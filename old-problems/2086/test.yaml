@@ -1,0 +1,31 @@
+name: 2086. Minimum Number of Food Buckets to Feed the Hamsters
+
+types:
+  inputs:
+    hamsters: std::string
+  output: int
+
+solutions:
+  cpp:
+    function: minimumBuckets
+
+test_cases:
+  example_1:
+    inputs:
+      hamsters: H..H
+    output: 2
+
+  example_2:
+    inputs:
+      hamsters: .H.H.
+    output: 1
+
+  example_3:
+    inputs:
+      hamsters: .HHH.
+    output: -1
+
+  test_case_179:
+    inputs:
+      hamsters: .HH.H.H.H..
+    output: 3
