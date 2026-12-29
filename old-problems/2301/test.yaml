@@ -1,0 +1,43 @@
+name: 2301. Match Substring After Replacement
+
+types:
+  inputs:
+    s: std::string
+    sub: std::string
+    mappings: std::vector<std::vector<char>>
+  output: bool
+
+solutions:
+  cpp:
+    function: matchReplacement
+
+test_cases:
+  example_1:
+    inputs:
+      s: fool3e7bar
+      sub: leet
+      mappings:
+        - [101, 51]
+        - [116, 55]
+        - [116, 56]
+    output: true
+
+  example_2:
+    inputs:
+      s: fooleetbar
+      sub: f00l
+      mappings:
+        - [111, 48]
+    output: false
+
+  example_3:
+    inputs:
+      s: Fool33tbaR
+      sub: leetd
+      mappings:
+        - [101, 51]
+        - [116, 55]
+        - [116, 56]
+        - [100, 98]
+        - [112, 98]
+    output: true
