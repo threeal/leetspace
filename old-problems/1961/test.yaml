@@ -1,0 +1,30 @@
+name: 1961. Check If String Is a Prefix of Array
+
+types:
+  inputs:
+    s: std::string
+    words: std::vector<std::string>
+  output: bool
+
+solutions:
+  cpp:
+    function: isPrefixString
+
+test_cases:
+  example_1:
+    inputs:
+      s: "iloveleetcode"
+      words: ["i", "love", "leetcode", "apples"]
+    output: true
+
+  example_2:
+    inputs:
+      s: "iloveleetcode"
+      words: ["apples", "i", "love", "leetcode"]
+    output: false
+
+  test_case_7:
+    inputs:
+      s: "a"
+      words: ["aa", "aaaa", "banana"]
+    output: false
