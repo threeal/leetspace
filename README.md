@@ -333,6 +333,7 @@ LeetSpace serves as a dedicated workspace and archive for my [LeetCode](https://
 | [664. Strange Printer](https://leetcode.com/problems/strange-printer/) | Hard | [C](./old-problems/0664/c/solution.c) [C++](./old-problems/0664/solution.cpp) |
 | [669. Trim a Binary Search Tree](https://leetcode.com/problems/trim-a-binary-search-tree/) | Medium | [C++](./old-problems/0669/solution.cpp) |
 | [670. Maximum Swap](https://leetcode.com/problems/maximum-swap/) | Medium | [C](./old-problems/0670/c/solution.c) [C++](./old-problems/0670/solution.cpp) |
+| [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | [C++](./old-problems/0672/solution.cpp) |
 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | [C](./old-problems/0678/c/solution.c) [C++](./old-problems/0678/solution.cpp) |
 | [679. 24 Game](https://leetcode.com/problems/24-game/) | Hard | [C](./old-problems/0679/c/solution.c) [C++](./old-problems/0679/solution.cpp) |
 | [680. Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | [C](./old-problems/0680/c/solution.c) [C++](./old-problems/0680/solution.cpp) |
