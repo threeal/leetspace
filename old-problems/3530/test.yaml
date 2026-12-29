@@ -1,0 +1,27 @@
+name: 3530. Maximum Profit from Valid Topological Order in DAG
+
+types:
+  inputs:
+    n: int
+    edges: std::vector<std::vector<int>>
+    score: std::vector<int>
+  output: int
+
+solutions:
+  cpp:
+    function: maxProfit
+
+test_cases:
+  example_1:
+    inputs:
+      n: 2
+      edges: [[0, 1]]
+      score: [2, 3]
+    output: 8
+
+  example_2:
+    inputs:
+      n: 3
+      edges: [[0, 1], [0, 2]]
+      score: [1, 6, 3]
+    output: 25
