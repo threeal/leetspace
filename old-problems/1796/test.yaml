@@ -19,3 +19,8 @@ test_cases:
     inputs:
       s: abc1111
     output: -1
+
+  test_case_119:
+    inputs:
+      s: ck077
+    output: 0
